@@ -22,7 +22,7 @@ public class LoginActionStepDefScenarioWithExample {
     @When("User enters {string} and {string}")
     public void user_enters_and(String string, String string2) {
         System.out.println("User enters username and password");
-        System.out.println("Username is "+string+" password is "+string2);
+        System.out.println("Username is updated to: "+string+" password is "+string2);
     }
     @Then("Message displayed Login Successful")
     public void message_displayed_login_successful() {
